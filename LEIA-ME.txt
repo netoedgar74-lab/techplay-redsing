@@ -1,0 +1,29 @@
+TECH PLAY — APK 11.01
+Primeira etapa do redesign Premium Cinematic Media Center.
+
+COMO GERAR O APK PELO GITHUB
+1. Extraia este ZIP no computador.
+2. Envie TODO o conteúdo da pasta techplay-main para a raiz do seu repositório GitHub,
+   incluindo a pasta oculta .github.
+3. Faça Commit changes na branch main.
+4. Abra Actions e aguarde o workflow "Build APK".
+5. Quando a execução terminar com sucesso, abra a execução e baixe o artefato
+   "TechPlay-APK-11.01".
+6. Extraia o APK e instale no dispositivo Android.
+
+O QUE ESTÁ INCLUÍDO NO APK 11.01
+- Identidade visual inicial preta e vermelha.
+- Interface horizontal com menu lateral fixo.
+- Tela inicial com área de destaque.
+- Destaque rotativo a cada 10 segundos usando filmes e séries encontrados na M3U.
+- Navegação manual entre os destaques.
+- Atalhos para canais, filmes, séries e listas.
+- Versão Android identificada como APK 11.01.
+
+IMPORTANTE
+Esta é a primeira etapa do redesign. Os catálogos com capas e o player evoluído
+serão trabalhados na etapa APK 11.02. O gerenciamento de múltiplas listas será
+trabalhado na etapa APK 11.03.
+
+A leitura M3U, o carregamento existente e o player atual foram preservados nesta etapa.
+A compilação deve ser confirmada pelo GitHub Actions antes da instalação.
